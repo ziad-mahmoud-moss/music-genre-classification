@@ -1,0 +1,16 @@
+              precision    recall  f1-score   support
+
+       blues       0.79      0.73      0.76        15
+   classical       0.88      0.93      0.90        15
+     country       0.65      0.73      0.69        15
+       disco       0.86      0.40      0.55        15
+      hiphop       0.68      0.87      0.76        15
+        jazz       0.81      0.87      0.84        15
+       metal       0.87      0.87      0.87        15
+         pop       0.67      0.80      0.73        15
+      reggae       0.61      0.73      0.67        15
+        rock       0.70      0.47      0.56        15
+
+    accuracy                           0.74       150
+   macro avg       0.75      0.74      0.73       150
+weighted avg       0.75      0.74      0.73       150
